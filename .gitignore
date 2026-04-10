@@ -1,0 +1,16 @@
+venv/
+.venv/
+env/
+bin/
+lib/
+
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+.DS_Store
+.directory
